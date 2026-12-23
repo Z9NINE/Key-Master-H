@@ -24,7 +24,7 @@ node design/scale.mjs
 - Some text is fitted to its column per language: the hero headline (`--display-fit`), the service-panel titles (`--title-fit`) and the panel bullet lists (`--list-fit`). Each value is the longest line's width in em, so that text always stays on one line. If you change that text, re-measure it.
 - Paired titles (the car-keys and house-keys panels) are written to similar lengths in every language, and both panels share one grid cell, so switching tabs never changes the page length.
 - Space is measured from what the eye sees: a photo between text and a rule gets the paragraph's half-leading plus descent added below it, so it looks equally far from both. On wide screens the contact panel's top padding equals the photo's gap to the details below.
-- Keep "El Monte" together with a no-break space (U+00A0) in regular text. Charter Bold has no no-break space and the browser substitutes a wider one, so bold text must not rely on it: the address is two lines (street, then city). A word joiner does not stop a break at a space.
+- Keep a two-word place name (such as "El Monte", the shop's earlier city) together with a no-break space (U+00A0) in regular text. Charter Bold has no no-break space and the browser substitutes a wider one, so bold text must not rely on it: the address is two lines (street, then city). A word joiner does not stop a break at a space.
 
 ## Checks
 
